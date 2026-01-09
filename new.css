@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(250, 250, 250);
+    color: black;
+}
+para{
+    font-size: 20px;
+    padding: 20px;
+    margin: 30px;
+    text-align: justify;
+    transition: all 0.3s ease-in-out;
+    color: brown;
+}
